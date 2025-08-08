@@ -32,19 +32,25 @@ body {
     position: absolute;
     color: #ffffff;
     font-weight: bold;
-    margin-top: 40px;
+    margin-top: 35px;
 }
 
 .lower {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    right: 0;
-    height: 50%;
+    bottom: 10px;
+    left: -320px;
+    right: 900px;
     display: flex;
     align-items: center;
     justify-content: center;
     flex-direction: column;
+    font-size: 12px;
+}
+
+.lower p {
+    color: #ffffff;
+    font-weight: bold;
+    margin-top: 3px;
 }
 
 .yellow-overlay {
@@ -53,8 +59,79 @@ body {
   right: -200px;
   width: 40%;
   height: 100%;
+  z-index: 1;
+}
+
+.yellow-bg {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
   background-color: rgba(239, 201, 68, 0.8);
   transform: skewX(-15deg);
   transform-origin: top right;
-  z-index: 1;
+  z-index: -1;
+}
+
+.content {
+  position: relative;
+  top: 20%;
+  right: 90px;
+  width: 60%;
+  height: 60%; 
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; 
+  color: black;
+  z-index: 2;
+  padding: 20px; 
+  box-sizing: border-box;
+}
+
+.read {
+    position: absolute;
+    font-size: 14px;
+    font-weight: 400;
+    margin-bottom: 10px;
+    top: -100px;
+    right: -70px;
+}
+
+.class {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    font-size: 30px;
+    font-weight: bolder;
+    text-align: right;
+    top: 100px;
+    right: -80px;
+    margin-top: auto;
+    margin-bottom: -110px;
+    margin-right: -90px;
+}
+
+.class2 {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    gap: 10px;
+    font-size: 14px;
+}
+
+.view-icon {
+    width: 16px;
+    height: 16px;
+}
+
+.class h2 {
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.number {
+    font-size: 90px;
+    font-weight: bold;
 }
